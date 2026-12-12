@@ -13,11 +13,11 @@ Halo, saya Imanuel dari Bengkayang, Kalimantan Barat. Selamat datang di profil G
 
 ## Featured project
 
-### [Unbloat](https://github.com/leunami-onyx/unbloat)
+### [Aether Toolbox](https://github.com/leunami-onyx/aether-toolbox)
 
-A single file Rust and egui Windows debloat tool: remove bloatware completely, disable telemetry and background load, lock the Windows version against surprise major upgrades, then download Brave. Developed with AI assistance, directed and tested by me on my own Windows 10 22H2 laptop (Core i3-5005U, 8 GB RAM), where Microsoft Edge, Cortana, and the usual sponsored apps were removed for real.
+A single file Rust and egui Windows toolbox: an Unbloat module that removes bloatware completely and disables telemetry, a Driver module that finds official drivers from the Microsoft Update Catalog, an OEM Apps module for official companion apps from every brand, and Device Info with a masked serial number. Windows Update comes in four modes: Normal, Recommended Half, Recommended Full, and Fully Off. Developed with AI assistance, directed and tested by me on my own Windows 10 22H2 laptop.
 
-Download: [Unbloat releases](https://github.com/leunami-onyx/unbloat/releases)
+Download: [Aether Toolbox v0.1.0](https://github.com/leunami-onyx/aether-toolbox/releases/tag/v0.1.0)
 
 ## Links
 
