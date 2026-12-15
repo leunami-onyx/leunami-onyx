@@ -17,7 +17,7 @@ Halo, saya Imanuel dari Bengkayang, Kalimantan Barat. Selamat datang di profil G
 
 A universal manual Android video camera app: manual focus, ISO, shutter, and white balance, 8-bit LOG flat for grading, EIS and OIS stabilizer control, Full sensor and 16:9 ratios, and last settings restored every time the app opens. Built for Android 16, directed and tested by me on a real device.
 
-Download: [Aether Lens v1.0.22](https://github.com/leunami-onyx/aether-lens/releases/tag/v1.0.22)
+Download: [Aether Lens v1.0.29](https://github.com/leunami-onyx/aether-lens/releases/tag/v1.0.29)
 
 ### [Aether Toolbox](https://github.com/leunami-onyx/aether-toolbox)
 
