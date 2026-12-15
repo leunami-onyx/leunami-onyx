@@ -1,8 +1,6 @@
 # Hi, I am Imanuel
 
-Information Systems graduate (S1 Sistem Informasi) from Universitas Kristen Satya Wacana, Salatiga, based in Bengkayang, West Kalimantan, Indonesia. I build under **Aether Studio**, focused on document automation, web apps, data-driven information systems, and Oracle DB administration.
-
-Halo, saya Imanuel dari Bengkayang, Kalimantan Barat. Selamat datang di profil GitHub saya.
+Bachelor of Information Systems graduate of Satya Wacana Christian University (SWCU), Salatiga, based in Bengkayang, West Kalimantan, Indonesia. I build under **Aether Studio**, focused on document automation, web apps, data-driven information systems, and Oracle DB administration.
 
 ## What I build
 
@@ -15,9 +13,9 @@ Halo, saya Imanuel dari Bengkayang, Kalimantan Barat. Selamat datang di profil G
 
 ### [Aether Lens](https://github.com/leunami-onyx/aether-lens)
 
-A universal manual Android video camera app: manual focus, ISO, shutter, and white balance, 8-bit LOG flat for grading, EIS and OIS stabilizer control, Full sensor and 16:9 ratios, and last settings restored every time the app opens. Built for Android 16, directed and tested by me on a real device.
+A manual Android video camera for creators whose stock camera has no pro mode: manual focus, ISO, shutter, and white balance, tap focus that locks sharp once with no autofocus running on its own, a LANDSCAPE focus toggle for scenery, four-mode Rust EIS stabilization with gyroscope calibration, and a flat LOG profile identical in preview and recorded file. Conceived, designed, and directed by Imanuel. Developed with AI assistance, tested on real hardware.
 
-Download: [Aether Lens v1.0.29](https://github.com/leunami-onyx/aether-lens/releases/tag/v1.0.29)
+Download: [Aether Lens v1.0](https://github.com/leunami-onyx/aether-lens/releases/tag/v1.0)
 
 ### [Aether Toolbox](https://github.com/leunami-onyx/aether-toolbox)
 
