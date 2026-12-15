@@ -15,7 +15,7 @@ Bachelor of Information Systems graduate of Satya Wacana Christian University (S
 
 A manual Android video camera for creators whose stock camera has no pro mode: manual focus, ISO, shutter, and white balance, tap focus that locks sharp once with no autofocus running on its own, a LANDSCAPE focus toggle for scenery, four-mode Rust EIS stabilization with gyroscope calibration, and a flat LOG profile identical in preview and recorded file. Conceived, designed, and directed by Imanuel. Developed with AI assistance, tested on real hardware.
 
-Download: [Aether Lens v1.0](https://github.com/leunami-onyx/aether-lens/releases/tag/v1.0)
+Download: [Aether Lens v1.0.1](https://github.com/leunami-onyx/aether-lens/releases/tag/v1.0.1)
 
 ### [Aether Toolbox](https://github.com/leunami-onyx/aether-toolbox)
 
