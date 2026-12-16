@@ -19,9 +19,9 @@ Download: [Aether Lens v1.0.2](https://github.com/leunami-onyx/aether-lens/relea
 
 ### [Aether Toolbox](https://github.com/leunami-onyx/aether-toolbox)
 
-A single file Rust and egui Windows toolbox: an Unbloat module that removes bloatware completely and disables telemetry, a Driver module that finds official drivers from the Microsoft Update Catalog, an OEM Apps module for official companion apps from every brand, and Device Info with a masked serial number. Windows Update comes in four modes: Normal, Recommended Half, Recommended Full, and Fully Off. Developed with AI assistance, directed and tested by me on my own Windows 10 22H2 laptop.
+A single file Rust and egui Windows toolbox: an Unbloat module that removes bloatware completely and disables telemetry, a Driver module that lists drivers with update status, official Microsoft Update Catalog download links, and text export, an OEM Apps module for official companion apps from every brand, and Device Info with a masked serial number. Windows Update comes in four modes: Normal, Recommended Half, Recommended Full, and Fully Off. Developed with AI assistance, directed and tested by me on my own Windows 10 22H2 laptop.
 
-Download: [Aether Toolbox v0.1.0](https://github.com/leunami-onyx/aether-toolbox/releases/tag/v0.1.0)
+Download: [Aether Toolbox v0.3.3](https://github.com/leunami-onyx/aether-toolbox/releases/tag/v0.3.3)
 
 ## Links
 
